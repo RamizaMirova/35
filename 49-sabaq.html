@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Remote Control UI</title>
+    <link rel="stylesheet" href="49-sabaq.css">
+</head>
+
+<body>
+
+    <div class="remote-container">
+        <div class="side-buttons">
+            <button class="btn">1</button>
+            <button class="btn">2</button>
+            <button class="btn">3</button>
+        </div>
+
+        <div class="center-section" onclick="exitBrowser()">
+            <div class="off-text">
+                o<br>f<br>f
+            </div>
+        </div>
+
+        <div class="side-buttons">
+            <button class="btn">4</button>
+            <button class="btn">5</button>
+            <button class="btn">6</button>
+        </div>
+    </div>
+
+    <script>
+        function exitBrowser() {
+            window.close();
+
+            setTimeout(() => {
+                if (!window.closed) {
+                    alert("Кнопка нажата! Но браузер запрещает закрывать вкладку скриптом.");
+                    window.location.href = "about:blank";
+                }
+            }, 500);
+        }
+    </script>
+
+</body>
+
+</html>
